@@ -10,7 +10,11 @@ def main():
     print("Example after acceptance: one of three members withdraws.")
     for hour in CHECK_HOURS:
         elapsed = hour - WITHDRAWAL_HOUR
-        print(elapsed, "hours after withdrawal:", team_status(len(SIKKA)-1, elapsed))
+        status = team_status(len(SIKKA) - 1, elapsed)
+        if status == "waiting":
+            left = 24 - elapsed
+            status += f" ({left} hour{'s' if left != 1 else ''} left)"
+        print(elapsed, "hours after withdrawal:", status)
 
 
 if __name__ == "__main__":
