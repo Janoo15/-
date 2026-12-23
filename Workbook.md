@@ -1,5 +1,7 @@
 # Sikka | RP05 Final Project
 
+**[Try Sikka — Smart Campus Navigation](https://try-sikka.emergent.host/)**
+
 **Scenario A — Hackathon Teams** · Due 24 December 2026
 
 **Hackathon entry** — Sikka uses a student's timetable, a 3D campus map and directional arrows to guide them to lecture halls. This workbook examines how the team registers its entry and keeps its place after a withdrawal.

@@ -1,5 +1,7 @@
 # Sikka | Scenario A · Hackathon Teams
 
+**[Try Sikka — Smart Campus Navigation](https://try-sikka.emergent.host/)**
+
 ## About
 
 This project checks hackathon registration and team status for student teams such as Sikka, whose entry is a campus navigation app that guides students to lecture halls.
