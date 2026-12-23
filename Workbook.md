@@ -11,7 +11,7 @@
 | Name | Proposed role | GitHub username |
 |---|---|---|
 | Reeman Alhamoud | Product Owner | Pending |
-| Najd Alsubaie | Software Developer | Pending |
+| Najd Alsubaie | Software Developer | Najd17 |
 | Jana Alorimah | QA Tester and QA Engineer | Janoo15 |
 
 The course specifies four students. Confirm that the instructor accepts three students covering four roles.
