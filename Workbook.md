@@ -10,7 +10,7 @@
 
 | Name | Proposed role | GitHub username |
 |---|---|---|
-| Reeman Alhamoud | Product Owner | Pending |
+| Reeman Alhamoud | Product Owner | techreeman |
 | Najd Alsubaie | Software Developer | Najd17 |
 | Jana Alorimah | QA Tester and QA Engineer | Janoo15 |
 
